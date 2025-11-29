@@ -194,3 +194,36 @@ button:active {
     background-color: #334155;
   }
 }
+
+/* Responsive Utilities */
+.grid-3-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .grid-3-cols {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  /* Make inputs easier to tap on mobile */
+  input,
+  button {
+    min-height: 44px;
+  }
+}

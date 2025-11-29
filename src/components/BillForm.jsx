@@ -81,7 +81,7 @@ const BillForm = ({ onSubmit }) => {
                         marginBottom: '1rem',
                         border: '1px solid #e2e8f0'
                     }}>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
                             <span style={{ fontSize: '0.875rem', fontWeight: '600', color: '#64748b' }}>Item {index + 1}</span>
                             {items.length > 1 && (
                                 <button
@@ -93,7 +93,9 @@ const BillForm = ({ onSubmit }) => {
                                         color: '#ef4444',
                                         cursor: 'pointer',
                                         fontSize: '0.875rem',
-                                        padding: 0
+                                        padding: 0,
+                                        width: 'auto',
+                                        minHeight: 'auto'
                                     }}
                                 >
                                     Remove
@@ -118,7 +120,7 @@ const BillForm = ({ onSubmit }) => {
                             </div>
                         </div>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem' }}>
+                        <div className="grid-3-cols">
                             <div className="form-group">
                                 <label htmlFor={`price-${index}`} style={{ fontSize: '0.875rem' }}>Price (₹)</label>
                                 <div style={{ position: 'relative' }}>
